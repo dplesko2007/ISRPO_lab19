@@ -153,3 +153,73 @@ if (cities.includes("Нью-Йорк") === true) {
 } else {
     console.log("Этого города нет в списке.")
 }
+
+let user2 = {
+    name: "Ivan",
+    age: 20,
+    isStudent: true,
+    sayHello: function() {
+        console.log(`Hello, my name is ${name}`);
+    },
+};
+
+console.log(user2);
+
+console.log(user2.name);
+console.log(user2.age);
+
+console.log(user2["name"]);
+
+let book = {
+    title: "Game of Thrones",
+    author: "George R.R. Martin",
+    year: 1993
+}
+
+console.log(book.title);
+console.log(book.author);
+console.log(book.year);
+
+book.year = 1994;
+
+user2.age = 30;
+user2.name = "Кирилл";
+delete user2.isStudent;
+console.log(user2);
+
+user2.sayHello();
+
+let car = {
+    brand: "Mustang",
+    year: 2015,
+    getInfo: function() {
+        console.log(`Brand: ${car.brand}, year: ${car.year}.`);
+    },
+}
+
+for (let key in user2) {
+    console.log(key + ": " + user2[key]);
+}
+
+let product = {
+    brand: "Apple",
+    model: "iPhone 16 Pro Max",
+    year: 2024
+}
+
+for (key in product) {
+    console.log(key + ": " + product[key]);
+}
+
+let student = {
+    name: "Григорий",
+    skills: ["HTML", "CSS", "JS"],
+    address: {
+        city: "Волжский",
+        street: "Пушкина",
+    },
+};
+
+console.log(student.skills[0]);
+console.log(student.address.city);
+
